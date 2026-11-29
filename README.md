@@ -6,6 +6,9 @@ Summarize richness, singletons and dominance in an ecological field survey. This
 
 Two surveys can have the same species count and very different abundance patterns. Report diversity alongside observed richness. [scikit-bio, Simpson dominance](https://scikit.bio/docs/latest/generated/skbio.diversity.alpha.dominance.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-egret](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-egret.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-egret)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-egret** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-egret-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/egret#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-egret-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-egret-starter-0.1.0.zip)
