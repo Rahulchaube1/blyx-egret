@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(egret_batch_header());
+    println!(egret_batch_record("2,0,2"));
+    println!(egret_batch_record("1"));
+}
